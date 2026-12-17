@@ -8,7 +8,14 @@
   - Optional additional notes
 - Exceptions can be stored as free form
 
-## 2026-10-01
+## 2026-11-26
+
+- Title: Modeling and visualizing software architecture: hands-on with struturizr
+- Description: After an introduction to the C4 model for software architecture, we will use the structurizr tool to visualize the architecture of our research software projects. Participants will learn a new tool for communicating and documenting software architecture. We'd also like to explore the limits of the C4 model for research software
+- Presenters: Flavio Hafner, Jaro Camphuijsen, Robin Richardson
+- [Recording](https://nlesc.sharepoint.com/:v:/r/sites/softwaresustainability/_layouts/15/stream.aspx?id=%2Fsites%2Fsoftwaresustainability%2FShared%20Documents%2FRecordings%2FSIG%20Software%20Quality%20_%20Sustainability%20(SQ_S)-20261126_140207-Meeting%20Recording.mp4&share=cQqF1mfPtpvOSKF_NImo4CVwEgUDlNOTUipPZbizFwefYJ1Gxg&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+## 2026-10-29
 
 - Title: What's New in Programming Languages
 - Description: At the eScience center we do most of our work in a select few programming languages: Python, R, C++, Fortran, Julia, JS. These languages are all decades old. Meanwhile, programming languages are still being developed, and we should be aware of these developments when it comes to technology readiness. I will give an overview of what features set the newest programming languages apart.
